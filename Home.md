@@ -14,14 +14,15 @@ SkillHub es una plataforma en línea diseñada para revolucionar la forma en que
 
 
 ## Índice
-[Introducción](https://github.com/Rodrigueza02/Proyecto-e-Historia-de-Usuario-UCC/wiki/1.-Introducci%C3%B3n)
+1. [Introducción](https://github.com/Rodrigueza02/Proyecto-e-Historia-de-Usuario-UCC/wiki/1.-Introducci%C3%B3n)
 
-[Descripción General](https://github.com/Rodrigueza02/Proyecto-e-Historia-de-Usuario-UCC/wiki/2.-Descripcion-General)
+2. [Descripción General](https://github.com/Rodrigueza02/Proyecto-e-Historia-de-Usuario-UCC/wiki/2.-Descripcion-General)
 
-[Requisitos de Interfaces Externas](https://github.com/Rodrigueza02/Proyecto-e-Historia-de-Usuario-UCC/wiki/3.-Requisitos-de-Interfaces-Externas)
+3. [Requisitos de Interfaces Externas](https://github.com/Rodrigueza02/Proyecto-e-Historia-de-Usuario-UCC/wiki/3.-Requisitos-de-Interfaces-Externas)
 
-[Características del Sistema](https://github.com/Rodrigueza02/Proyecto-e-Historia-de-Usuario-UCC/wiki/4.-Caracteristicas-del-SIstema)
+4. [Características del Sistema](https://github.com/Rodrigueza02/Proyecto-e-Historia-de-Usuario-UCC/wiki/4.-Caracteristicas-del-SIstema)
 
-Universidad Cooperativa de Colombia Campus Pasto. 2024
+
+Universidad Cooperativa de Colombia Campus Pasto 2024
 
 
