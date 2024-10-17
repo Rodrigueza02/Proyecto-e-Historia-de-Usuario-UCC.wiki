@@ -14,7 +14,7 @@ SkillHub es una plataforma en línea diseñada para revolucionar la forma en que
 
 
 ## Índice
-[Introducción]
+[Introducción] https://github.com/Rodrigueza02/Proyecto-e-Historia-de-Usuario-UCC/wiki/1.-Introducci%C3%B3n
 [Descripción general]
 [Requisitos de interfaces externas]
 [Características del sistema]
