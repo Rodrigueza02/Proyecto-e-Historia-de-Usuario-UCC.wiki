@@ -12,7 +12,8 @@
 ## Descripción del proyecto
 SkillHub es una plataforma en línea diseñada para revolucionar la forma en que las personas encuentran empleo y las empresas contratan talento. Nuestra plataforma conecta a profesionales de todos los niveles con oportunidades laborales.
 
-Índice
+
+## Índice
 [Introducción]
 [Descripción general]
 [Requisitos de interfaces externas]
