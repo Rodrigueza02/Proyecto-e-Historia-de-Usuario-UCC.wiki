@@ -1,1 +1,5 @@
 ## HISTORIA DE USUARIO DETALLADA
+
+| Identificador         |                                                       HU001                                                                    |
+| :---                  |                                                       :---:                                                                    |
+| Nombre                |                               Registro mediante correo electrónico                                                             |
