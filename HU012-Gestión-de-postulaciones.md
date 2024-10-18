@@ -1,9 +1,9 @@
 ## HISTORIA DE USUARIO DETALLADA
 
-| Identificador           | HU001                                           |
+| Identificador           | HU012                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  | Registro mediante correo electrónico            |
-| Descripción             |
+| Nombre                  | Gestión de postulaciones            |
+| Descripción             | Como usuario quiero poder ver el historial de mis postulaciones, incluyendo el estado (pendiente, en revisión, rechazado, entrevista programada) y la fecha de envío para hacer un seguimiento de mi búsqueda de empleo
 | Criterios de aceptación |
 |                         |
 |                         |
