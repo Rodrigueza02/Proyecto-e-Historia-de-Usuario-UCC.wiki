@@ -11,8 +11,8 @@
 |                         |5. Permitir al usuario organizar los archivos en carpetas o categorías.
 |                         |6. Ofrecer una vista previa de los documentos antes de subirlos.
 |                         |7. Implementar medidas de seguridad para proteger los datos personales de los usuarios.
-| Mockups                 |
-| Autor                   |
+| Mockups                 |![image](https://github.com/user-attachments/assets/b95681c9-2c05-46a8-ba00-2cf0e61bc8bc)
+| Autor                   | Juliana rodriguez
 
 
 ***
