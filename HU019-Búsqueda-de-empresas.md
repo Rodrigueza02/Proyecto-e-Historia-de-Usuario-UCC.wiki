@@ -10,7 +10,7 @@
 |                         |4. Mostrar información de la empresa como: nombre, logo, descripción, ubicación, industria y redes sociales.
 |                         |5. Permitir a los usuarios dejar reseñas y valoraciones sobre las empresas con las que han interactuado.
 | Diagrama                |
-| Autor                   | 
+| Autor                   | Juliana rodriguez
 
 
 ***
