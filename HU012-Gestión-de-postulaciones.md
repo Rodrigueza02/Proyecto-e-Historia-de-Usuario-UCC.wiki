@@ -12,8 +12,8 @@
 |                         |6. Permitir al usuario filtrar sus postulaciones por estado, fecha o empresa.
 |                         |7. Enviar notificaciones al usuario cuando haya cambios en el estado de sus postulaciones.
 |                         |8. Mostrar un historial de todas las comunicaciones relacionadas con cada postulación.
-| Mockups                 |
-| Autor                   |
+| Mockups                 |![image](https://github.com/user-attachments/assets/3e76f05a-9cbb-4a15-af9e-e0fd0ea5a818)
+| Autor                   | Juliana Rodriguez
 
 
 ***
