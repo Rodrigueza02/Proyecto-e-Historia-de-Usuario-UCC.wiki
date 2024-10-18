@@ -16,7 +16,7 @@
 
 ### REVISION 
 
-| Criterio      | Comentario                                | Realizado por    |
+| Criterio      | Comentario                                | Revisado por    |
 |---------------|-------------------------------------------|------------------|
 | Completo      | 0k. |  |
 | Consistente   |  |  |
