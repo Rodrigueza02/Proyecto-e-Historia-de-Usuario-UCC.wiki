@@ -1,9 +1,9 @@
 ## HISTORIA DE USUARIO DETALLADA
 
-| Identificador           | HU001                                           |
+| Identificador           | HU017                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  | Registro mediante correo electrónico            |
-| Descripción             |
+| Nombre                  | Notificaciones sobre cambios en postulaciones          |
+| Descripción             | Como usuario quiero recibir notificaciones por correo electrónico o push cuando haya cambios en el estado de mis postulaciones para estar informado
 | Criterios de aceptación |
 |                         |
 |                         |
