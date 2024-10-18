@@ -1,16 +1,16 @@
 ## HISTORIA DE USUARIO DETALLADA
 
-| Identificador           | HU001                                           |
+| Identificador           | HU004                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  | Registro mediante correo electrónico            |
-| Descripción             |
-| Criterios de aceptación |
-|                         |
-|                         |
-|                         |
-|                         |
-|                         |
-|                         |
+| Nombre                  | Edición de perfil profesional                   |
+| Descripción             | Como usuario registrado quiero poder editar cualquier campo de mi perfil en cualquier momento para mantener mmi información actualizada.|
+| Criterios de aceptación |1. Todos los campos del perfil deben ser editables por el usuario.
+|                         |2. Se debe guardar los cambios automáticamente a medida que el usuario los realiza o proporcionar un botón de "guardar" explícito.|
+|                         |3. Después de guardar los cambios, se debe mostrar un mensaje de confirmación al usuario, indicando que la información se ha actualizado correctamente.
+|                         |4. Los datos ingresados deben ser validados para asegurar que sean correctos y consistentes.|
+|                         |5. Se establecerá un limite de caracteres para cada campo.
+|                         |6. Se debe limitar el tamaño de los archivos y tipo de archivo permitido.
+|                         |7. El usuario puede eliminar secciones completas de su perfil.
 | Mockups                 |
 | Autor                   |
 
