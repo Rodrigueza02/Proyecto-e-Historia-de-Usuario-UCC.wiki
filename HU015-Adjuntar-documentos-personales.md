@@ -1,9 +1,9 @@
 ## HISTORIA DE USUARIO DETALLADA
 
-| Identificador           | HU001                                           |
+| Identificador           | HU015                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  | Registro mediante correo electrónico            |
-| Descripción             |
+| Nombre                  | Adjuntar documentos personales             |
+| Descripción             | Como usuario, quiero poder subir documentos profesionales (CV, cartas de recomendación, portafolio) en diferentes formatos para complementar mi perfil
 | Criterios de aceptación |
 |                         |
 |                         |
