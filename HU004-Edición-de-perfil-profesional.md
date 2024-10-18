@@ -11,8 +11,8 @@
 |                         |5. Se establecerá un limite de caracteres para cada campo.
 |                         |6. Se debe limitar el tamaño de los archivos y tipo de archivo permitido.
 |                         |7. El usuario puede eliminar secciones completas de su perfil.
-| Mockups                 |
-| Autor                   |
+| Mockups                 |![image](https://github.com/user-attachments/assets/a6029737-1be0-4c6c-84dd-11117294993b)
+| Autor                   | Juliana Rodriguez
 
 
 ***
