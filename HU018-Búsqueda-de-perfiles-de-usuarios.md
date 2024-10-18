@@ -9,7 +9,7 @@
 |                         |3. Mostrar información relevante sobre cada perfil en los resultados de búsqueda, como: nombre, titulo del puesto, empresa, resumen del perfil, educación, experiencia laboral.
 |                         |4. Personalizar los resultados de búsqueda en función del historial de búsqueda y las conexiones del usuario.
 | Mockups                 |
-| Autor                   |
+| Autor                   |Juliana rodriguez
 
 
 ***
