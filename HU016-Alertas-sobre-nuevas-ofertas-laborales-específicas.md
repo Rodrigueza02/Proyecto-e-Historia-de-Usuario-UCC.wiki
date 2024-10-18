@@ -1,9 +1,9 @@
 ## HISTORIA DE USUARIO DETALLADA
 
-| Identificador           | HU001                                           |
+| Identificador           | HU016                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  | Registro mediante correo electrónico            |
-| Descripción             |
+| Nombre                  | Alertas sobre nuevas ofertas laborales específicas           |
+| Descripción             | Como usuario quiero poder crear alertas personalizadas para recibir notificaciones sobre nuevas ofertas de empleo que coincidan con mis criterios de búsqueda (keywords, ubicación, industria) para estar al tanto de las últimas oportunidades.
 | Criterios de aceptación |
 |                         |
 |                         |
