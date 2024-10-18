@@ -9,8 +9,8 @@
 |                         |3. Utilizar gráficos sencillos para visualizar esta información de forma más clara y atractiva.
 |                         |4. Permitir al usuario filtrar las estadísticas por rangos de fechas, categorías de empleo o empresas.
 |                         |5. Permitir al usuario comparar el rendimiento de sus postulaciones a lo largo del tiempo o entre diferentes categorías de empleo.
-| Mockups                 |
-| Autor                   |
+| Mockups                 |![image](https://github.com/user-attachments/assets/d6d92070-b6de-492b-ae75-0d1376c94e45)
+| Autor                   | Juliana Rodriguez
 
 
 ***
