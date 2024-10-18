@@ -2,7 +2,7 @@
 
 | Identificador           | HU001                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  | Registro mediante correo electrónico            |
+| Nombre                  | Búsqueda de ofertas de empleo            |
 | Descripción             | Proceso de búsqueda y visualización de ofertas de empleo dentro de la plataforma.
 | Criterios de aceptación | 1. El usuario ingresa criterios de búsqueda en el motor de búsqueda.
 |                         | 2. El sistema procesa los criterios y busca en la base de datos de ofertas de empleo.
@@ -18,7 +18,7 @@
 
 | Criterio      | Comentario                                | Revisado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | 0k. |  |
+| Completo      |  |  |
 | Consistente   |  |  |
 | Negociable    |  |  |
 | Valiosa       |  |  |
