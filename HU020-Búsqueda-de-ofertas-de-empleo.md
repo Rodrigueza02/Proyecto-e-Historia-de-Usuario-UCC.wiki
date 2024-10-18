@@ -1,9 +1,9 @@
 ## HISTORIA DE USUARIO DETALLADA
 
-| Identificador           | HU001                                           |
+| Identificador           | HU020                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  |      |
-| Descripción             | 
+| Nombre                  |  Búsqueda de ofertas de empleo    |
+| Descripción             |  Como usuario quiero poder buscar ofertas de empleo por keywords, ubicación, industria o nivel de experiencia para encontrar las oportunidades que me interesan.
 | Criterios de aceptación | 
 |                         | 
 |                         | 
