@@ -11,8 +11,8 @@
 |                         |5. La dirección de correo electrónico del usuario debe ser almacenada de forma segura en la base de datos, siguiendo las mejores prácticas de seguridad.
 |                         |6. El enlace de confirmación incluido en el correo electrónico debe estar encriptado para proteger la información del usuario. 
 |                         |7. El sistema debe manejar correctamente los errores que puedan surgir durante el proceso de registro, como por ejemplo, problemas de conexión con el servidor de correo electrónico.
-| Mockups                 |
-| Autor                   | 
+| Mockups                 | ![image](https://github.com/user-attachments/assets/b6f4a782-de08-4040-b806-c2eb45d52519)
+| Autor                   | Juliana Rodriguez
 
 
 ***
