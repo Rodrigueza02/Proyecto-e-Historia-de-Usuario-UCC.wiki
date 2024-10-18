@@ -1,9 +1,9 @@
 ## HISTORIA DE USUARIO DETALLADA
 
-| Identificador           | HU001                                           |
+| Identificador           | HU09                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  | Registro mediante correo electrónico            |
-| Descripción             |
+| Nombre                  | Publicación de artículos largos           |
+| Descripción             | Como usuario registrado quiero poder publicar artículos extensos con formato de texto enriquecido (negrita, cursiva, listas) para compartir mi conocimiento en profundidad
 | Criterios de aceptación |
 |                         |
 |                         |
