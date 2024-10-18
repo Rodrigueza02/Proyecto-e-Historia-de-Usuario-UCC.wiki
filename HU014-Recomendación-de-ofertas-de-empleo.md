@@ -1,9 +1,9 @@
 ## HISTORIA DE USUARIO DETALLADA
 
-| Identificador           | HU001                                           |
+| Identificador           | HU014                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  | Registro mediante correo electrónico            |
-| Descripción             |
+| Nombre                  | Recomendación de ofertas de empleo            |
+| Descripción             | Como usuario quiero recibir recomendaciones de ofertas de empleo basadas en mi perfil profesional y mi historial de búsqueda para encontrar oportunidades relevantes
 | Criterios de aceptación |
 |                         |
 |                         |
