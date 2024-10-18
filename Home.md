@@ -4,7 +4,7 @@
 * Juliana Rodriguez mariag.rodrigueza@campusucc.edu.co
 * Andrés Criollo andres.criollo@campusucc.edu.co
 * Manuela Betancourth manuela.betancourt@campusucc.edu.co
-* Daniel Perez 
+* Daniel Pérez daniel.perezmu@campusucc.edu.co
 
 ## Título del proyecto
 **SkillHub**
