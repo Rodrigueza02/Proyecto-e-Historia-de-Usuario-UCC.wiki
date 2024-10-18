@@ -10,7 +10,6 @@
 |                         |4. El usuario debe poder previsualizar los archivos adjuntos para verificar que se hayan cargado correctamente.
 |                         |5. El usuario debe poder elegir el orden en que se muestran los elementos dentro de la actualización. 
 |                         |6. Se debe informar al usuario sobre los derechos de autor y las restricciones legales relacionadas con la publicación de contenido.
-|                         |
 | Mockups                 |
 | Autor                   |
 
