@@ -11,8 +11,8 @@
 |                         | 5. El perfil creado debe ser visualmente atractivo y fácil de leer.
 |                         | 6. El usuario debe poder editar y actualizar su perfil en cualquier momento.|
 |                         | 7. El usuario debe tener control sobre qué información de su perfil es pública y qué información es privada.|
-| Mockups                 |
-| Autor                   |
+| Mockups                 |![image](https://github.com/user-attachments/assets/dd21754a-47fd-4753-82c9-908b56cb6eca)
+| Autor                   | Juliana Rodriguez
 
 
 ***
