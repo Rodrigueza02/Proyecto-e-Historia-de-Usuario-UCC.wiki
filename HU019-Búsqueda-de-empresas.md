@@ -2,7 +2,7 @@
 
 | Identificador           | HU001                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  | Registro mediante correo electrónico            |
+| Nombre                  | Búsqueda de empresas            |
 | Descripción             | Proceso de búsqueda y visualización de perfiles de empresas registradas en la plataforma
 | Criterios de aceptación | 1. El usuario ingresa criterios de búsqueda en el motor de búsqueda.
 |                         | 2. El sistema procesa los criterios y busca en la base de datos de empresas.
@@ -18,10 +18,10 @@
 
 | Criterio      | Comentario                                | Revisado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      |  | Daniel Perez |
-| Consistente   |  | Daniel Perez |
-| Negociable    |  | Daniel Perez |
-| Valiosa       |  | Daniel Perez |
-| Estimable     |  | Daniel Perez |
-| Pequeña       |  | Daniel Perez |
-| Comprobable   |  | Daniel Perez |
+| Completo      |  |  |
+| Consistente   |  |  |
+| Negociable    |  |  |
+| Valiosa       |  |  |
+| Estimable     |  |  |
+| Pequeña       |  |  |
+| Comprobable   |  |  |
