@@ -13,8 +13,8 @@
 |                         |7. El sistema debe actualizar el estado de la cuenta del usuario, indicando que su identidad ha sido verificada.
 |                         |8. Se debe permitir al usuario solicitar un nuevo código de verificación en caso de no haber recibido el primero.
 |                         |9. El proceso de verificación debe ser seguro y proteger los datos del usuario. Los códigos de verificación deben ser únicos y tener una duración limitada.
-| Mockups                 |
-| Autor                   |
+| Mockups                 |![image](https://github.com/user-attachments/assets/a254e8ab-cec7-4aa2-9706-f053e2a20972)
+| Autor                   | Juliana Rodriguez
 
 
 ***
