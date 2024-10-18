@@ -3,7 +3,11 @@
 | Identificador           | HU001                                           |
 |-------------------------|-------------------------------------------------|
 | Nombre                  | Registro mediante correo electrónico            |
-| Descripción             |
+| Descripción             | Como usuario registrado, quiero tener 
+                            la opción de verificar mi correo 
+                            electrónico y número de teléfono para 
+                            aumentar la seguridad de mi cuenta y 
+                            validar mi identidad
 | Criterios de aceptación |
 |                         |
 |                         |
