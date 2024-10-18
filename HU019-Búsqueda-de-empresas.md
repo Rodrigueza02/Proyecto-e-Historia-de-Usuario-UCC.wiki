@@ -1,9 +1,9 @@
 ## HISTORIA DE USUARIO DETALLADA
 
-| Identificador           | HU001                                           |
+| Identificador           | HU019                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  |             |
-| Descripción             | 
+| Nombre                  | Búsqueda de empresas             |
+| Descripción             | Como usuario quiero poder buscar empresas por nombre, industria o ubicación para conocer más sobre ellas
 | Criterios de aceptación | 
 |                         | 
 |                         | 
