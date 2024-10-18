@@ -10,7 +10,7 @@
 |                         |4. Ofrecer diferentes canales para recibir las notificaciones.
 |                         |5. Permitir al usuario editar o eliminar las alertas en cualquier momento.
 | Mockups                 |
-| Autor                   |
+| Autor                   |Juliana rodriguez
 
 
 ***
