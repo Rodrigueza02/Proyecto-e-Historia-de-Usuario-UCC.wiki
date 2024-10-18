@@ -12,8 +12,8 @@
 |                         |6. Antes de publicar, permitir a las empresas ver una vista previa de cómo se verá la oferta en la plataforma.
 |                         |7. Proporcionar estadísticas sobre el rendimiento de cada oferta.
 |                         |8. Permitir buscar ofertas de empleo por ubicación geográfica.
-| Mockups                 |
-| Autor                   |
+| Mockups                 |![image](https://github.com/user-attachments/assets/3aef0b65-6f3f-4cab-9236-526a8dbb7791)
+| Autor                   | Juliana Rodriguez
 
 
 ***
