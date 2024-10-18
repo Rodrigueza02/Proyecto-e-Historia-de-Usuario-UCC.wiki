@@ -10,8 +10,8 @@
 |                         |4. Permitir adjuntar archivos como CV, portafolio o cartas de recomendación.
 |                         |5. Proporcionar una sección en el perfil del usuario donde pueda ver el historial de sus postulaciones y su estado.
 |                         |6. Enviar notificaciones al usuario cuando haya novedades en sus postulaciones.
-| Mockups                 |
-| Autor                   |
+| Mockups                 |![image](https://github.com/user-attachments/assets/fd63269d-23a1-4395-b681-0b261e5ade31)
+| Autor                   | Juliana Rodrigues
 
 
 ***
