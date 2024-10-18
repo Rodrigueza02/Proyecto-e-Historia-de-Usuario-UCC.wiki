@@ -11,7 +11,7 @@
 |                         |5. Permitir al usuario elegir qué tipos de notificaciones desea recibir y en qué canales.
 |                         |6. Ofrecer la opción de agregar eventos de entrevistas directamente al calendario del usuario.
 | Mockups                 |
-| Autor                   |
+| Autor                   |Juliana rodriguez
 
 
 ***
