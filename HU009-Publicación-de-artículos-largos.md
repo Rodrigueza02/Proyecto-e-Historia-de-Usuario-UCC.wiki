@@ -9,8 +9,8 @@
 |                         |3. El sistema debe guardar automáticamente el borrador del artículo a medida que el usuario escribe, evitando la pérdida de información en caso de interrupciones.
 |                         |4. El usuario debe poder ver una vista previa de cómo se verá el artículo en la plataforma.
 |                         |5. Se deben ofrecer opciones para compartir los artículos en diferentes redes sociales.
-| Mockups                 |
-| Autor                   |
+| Mockups                 |![image](https://github.com/user-attachments/assets/eafc6956-6f36-4df0-849c-1b2ee90fb3e2)
+| Autor                   | Juliana Rodriguz
 
 
 ***
