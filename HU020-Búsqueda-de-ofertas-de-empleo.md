@@ -2,14 +2,14 @@
 
 | Identificador           | HU001                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  | Búsqueda de ofertas de empleo            |
-| Descripción             | Proceso de búsqueda y visualización de ofertas de empleo dentro de la plataforma.
-| Criterios de aceptación | 1. El usuario ingresa criterios de búsqueda en el motor de búsqueda.
-|                         | 2. El sistema procesa los criterios y busca en la base de datos de ofertas de empleo.
-|                         | 3. Se genera una lista de resultados que coinciden con los criterios de búsqueda.
-|                         | 4. El sistema muestra los resultados ordenados por relevancia en la interfaz del usuario.
+| Nombre                  |      |
+| Descripción             | 
+| Criterios de aceptación | 
+|                         | 
+|                         | 
+|                         | 
 | Diagrama                |
-| Autor                   | @DANIEL-PRZZ
+| Autor                   | 
 
 
 ***
