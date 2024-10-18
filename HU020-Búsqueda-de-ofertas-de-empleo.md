@@ -9,7 +9,7 @@
 |                         |3. Permitir a los usuarios poder filtrar su búsqueda por medio de: ubicación, nivel de experiencia, salario, fecha de publicación, habilidades requeridas, empresa y más.
 |                         |4. Personalizar los resultados de búsqueda en función del historial de búsqueda y las preferencias del usuario.
 | Mockups                 |
-| Autor                   | 
+| Autor                   | Juliana rodriguez
 
 
 ***
