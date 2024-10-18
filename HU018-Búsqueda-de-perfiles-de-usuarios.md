@@ -1,9 +1,9 @@
 ## HISTORIA DE USUARIO DETALLADA
 
-| Identificador           | HU001                                           |
+| Identificador           | HU018                                           |
 |-------------------------|-------------------------------------------------|
-| Nombre                  | Registro mediante correo electrónico            |
-| Descripción             |
+| Nombre                  | Búsqueda de perfiles de usuarios            |
+| Descripción             | Como usuario quiero poder buscar otros perfiles profesionales por nombre, habilidades, ubicación o empresa para establecer contactos.
 | Criterios de aceptación |
 |                         |
 |                         |
