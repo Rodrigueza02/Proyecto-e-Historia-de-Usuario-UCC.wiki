@@ -8,7 +8,7 @@
 |                         |2. Los resultados de la búsqueda deben ser relevantes y estar ordenados por relevancia, mostrando las ofertas más adecuadas en primer lugar.
 |                         |3. Permitir a los usuarios poder filtrar su búsqueda por medio de: ubicación, nivel de experiencia, salario, fecha de publicación, habilidades requeridas, empresa y más.
 |                         |4. Personalizar los resultados de búsqueda en función del historial de búsqueda y las preferencias del usuario.
-| Mockups                 |
+| Mockups                 |![image](https://github.com/user-attachments/assets/751caa0b-b1ce-41f6-8948-30c86b27c0dc)
 | Autor                   | Juliana rodriguez
 
 
