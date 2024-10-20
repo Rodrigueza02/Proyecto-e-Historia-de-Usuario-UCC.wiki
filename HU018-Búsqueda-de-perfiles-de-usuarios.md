@@ -8,7 +8,7 @@
 |                         |2. Los resultados de la búsqueda deben ser relevantes y estar ordenados por relevancia, mostrando los perfiles más adecuados en primer lugar.
 |                         |3. Mostrar información relevante sobre cada perfil en los resultados de búsqueda, como: nombre, titulo del puesto, empresa, resumen del perfil, educación, experiencia laboral.
 |                         |4. Personalizar los resultados de búsqueda en función del historial de búsqueda y las conexiones del usuario.
-| Mockups                 |
+| Mockups                 |![image](https://github.com/user-attachments/assets/e243f2c5-c694-49c2-9372-4a07afb43401)
 | Autor                   |Juliana rodriguez
 
 
