@@ -10,7 +10,7 @@
 |                         |4. Almacenar un historial de todas las notificaciones enviadas al usuario.
 |                         |5. Permitir al usuario elegir qué tipos de notificaciones desea recibir y en qué canales.
 |                         |6. Ofrecer la opción de agregar eventos de entrevistas directamente al calendario del usuario.
-| Mockups                 |
+| Mockups                 |![image](https://github.com/user-attachments/assets/0862776d-40b7-4069-a73b-2131e1e41a3f)
 | Autor                   |Juliana rodriguez
 
 
