@@ -9,7 +9,7 @@
 |                         |3. Permitir al usuario elegir la frecuencia con la que desea recibir las notificaciones.
 |                         |4. Ofrecer diferentes canales para recibir las notificaciones.
 |                         |5. Permitir al usuario editar o eliminar las alertas en cualquier momento.
-| Mockups                 |
+| Mockups                 |![image](https://github.com/user-attachments/assets/6d9915ff-5ed2-4ac9-95bd-9968a3c8da7c)
 | Autor                   |Juliana rodriguez
 
 
