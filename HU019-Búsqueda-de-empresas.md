@@ -9,7 +9,7 @@
 |                         |3. Permitir a los usuarios buscar por: empresa, ubicación, tamaño de empresa, palabras clave.
 |                         |4. Mostrar información de la empresa como: nombre, logo, descripción, ubicación, industria y redes sociales.
 |                         |5. Permitir a los usuarios dejar reseñas y valoraciones sobre las empresas con las que han interactuado.
-| Diagrama                |
+| Diagrama                |![image](https://github.com/user-attachments/assets/3de3b5b1-6a73-4cd7-8d12-df81f8c3da25)
 | Autor                   | Juliana rodriguez
 
 
