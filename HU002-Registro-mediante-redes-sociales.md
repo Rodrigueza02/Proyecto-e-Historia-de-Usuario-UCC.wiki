@@ -13,7 +13,7 @@
 |                         | 6. El usuario debe tener la opción de desconectar su cuenta de red social de su cuenta local en cualquier momento.|
 |                         | 7. Se debe garantizar la privacidad de los datos del usuario, siguiendo las políticas de privacidad de las redes sociales y las regulaciones de protección de datos aplicables.|
 | Mockups                 |![image](https://github.com/user-attachments/assets/c42af143-47b5-43d0-9c14-5b37c4fcc375)
-| Autor                   | Juliana Rodriguez
+| Autor                   | Andrés Criollo
 
 
 ***
@@ -22,10 +22,10 @@
 
 | Criterio      | Comentario                                | Revisado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | 0k. |  |
-| Consistente   |  |  |
-| Negociable    |  |  |
-| Valiosa       |  |  |
-| Estimable     |  |  |
-| Pequeña       |  |  |
-| Comprobable   |  |  |
+| Completo      | ok. | Juliana Rodriguez  |
+| Consistente   | ok. | Juliana Rodriguez  |
+| Negociable    | ok. | Juliana Rodriguez  |
+| Valiosa       | ok. | Juliana Rodriguez  |
+| Estimable     | ok. | Juliana Rodriguez  |
+| Pequeña       | ok. | Juliana Rodriguez  |
+| Comprobable   | ok. | Juliana Rodriguez  |
