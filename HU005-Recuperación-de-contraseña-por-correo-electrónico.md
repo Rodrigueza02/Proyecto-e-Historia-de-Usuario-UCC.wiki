@@ -13,7 +13,7 @@
 |                         |7. La nueva contraseña debe cumplir con los requisitos de seguridad establecidos.|
 |                         |8. Una vez que la nueva contraseña se ha establecido, el sistema debe mostrar un mensaje de confirmación al usuario, indicándole que su contraseña ha sido actualizada.|
 | Mockups                 |![image](https://github.com/user-attachments/assets/702b2edf-424f-4b46-8a86-a65a226b9c9a)
-| Autor                   | Juliana Rodriguez
+| Autor                   | Andrés Criollo
 
 
 ***
@@ -22,12 +22,12 @@
 
 | Criterio      | Comentario                                | Revisado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | 0k. |  |
-| Consistente   |  |  |
-| Negociable    |  |  |
-| Valiosa       |  |  |
-| Estimable     |  |  |
-| Pequeña       |  |  |
-| Comprobable   |  |  |
+| Completo      | ok. | Juliana Rodriguez |
+| Consistente   |  | Juliana Rodriguez |
+| Negociable    |  | Juliana Rodriguez |
+| Valiosa       |  | Juliana Rodriguez |
+| Estimable     |  | Juliana Rodriguez |
+| Pequeña       |  | Juliana Rodriguez |
+| Comprobable   |  | Juliana Rodriguez |
 
 
