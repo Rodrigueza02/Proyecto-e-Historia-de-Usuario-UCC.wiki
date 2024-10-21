@@ -14,7 +14,7 @@
 |                         |8. Se debe permitir al usuario solicitar un nuevo código de verificación en caso de no haber recibido el primero.
 |                         |9. El proceso de verificación debe ser seguro y proteger los datos del usuario. Los códigos de verificación deben ser únicos y tener una duración limitada.
 | Mockups                 |![image](https://github.com/user-attachments/assets/a254e8ab-cec7-4aa2-9706-f053e2a20972)
-| Autor                   | Juliana Rodriguez
+| Autor                   | Andrés Criollo
 
 
 ***
@@ -23,10 +23,10 @@
 
 | Criterio      | Comentario                                | Revisado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | 0k. |  |
-| Consistente   |  |  |
-| Negociable    |  |  |
-| Valiosa       |  |  |
-| Estimable     |  |  |
-| Pequeña       |  |  |
-| Comprobable   |  |  |
+| Completo      | 0k. | Juliana Rodriguez |
+| Consistente   |  | Juliana Rodriguez |
+| Negociable    |  | Juliana Rodriguez |
+| Valiosa       |  | Juliana Rodriguez |
+| Estimable     |  | Juliana Rodriguez |
+| Pequeña       |  | Juliana Rodriguez |
+| Comprobable   |  | Juliana Rodriguez |
