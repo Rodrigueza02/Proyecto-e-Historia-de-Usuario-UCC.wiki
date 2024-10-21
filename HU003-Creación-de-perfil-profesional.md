@@ -21,10 +21,10 @@
 
 | Criterio      | Comentario                                | Revisado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | 0k. |  |
-| Consistente   |  |  |
-| Negociable    |  |  |
-| Valiosa       |  |  |
-| Estimable     |  |  |
-| Pequeña       |  |  |
-| Comprobable   |  |  |
+| Completo      | ok. | Andrés Criollo |
+| Consistente   | ok. | Andrés Criollo |
+| Negociable    | ok. | Andrés Criollo |
+| Valiosa       | ok. | Andrés Criollo |
+| Estimable     | ok. | Andrés Criollo |
+| Pequeña       | ok. | Andrés Criollo |
+| Comprobable   | ok. | Andrés Criollo |
