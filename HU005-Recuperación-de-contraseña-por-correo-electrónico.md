@@ -4,7 +4,7 @@
 |-------------------------|---------------------------------------------------|
 | Nombre                  | Recuperación de contraseña por correo electrónico |
 | Descripción             | Como usuario registrado quiero poder recuperar mi contraseña a través de mi correo electrónico registrado para poder acceder nuevamente a mi cuenta en caso de haber olvidado la contraseña.| 
-| Criterios de aceptación |1. Deberá existir un enlace o botón visible en la página de inicio de sesión que indique "Olvidé mi contraseña".
+| Criterios de aceptación |1. Deberá existir una pestaña que indique "olvide mi contraseña".
 |                         |2. Al hacer clic en el enlace, se debe mostrar un formulario donde el usuario ingrese la dirección de correo electrónico asociada a su cuenta.
 |                         |3. El sistema debe validar que la dirección de correo electrónico ingresada exista, en el caso de que no exista se debe mostrar un mensaje de error al usuario
 |                         |4. Si la dirección de correo electrónico es válida, el sistema debe enviar un correo electrónico al usuario con un enlace único para restablecer la contraseña.
