@@ -12,7 +12,7 @@
 |                         |6. El enlace de confirmación incluido en el correo electrónico debe estar encriptado para proteger la información del usuario. 
 |                         |7. El sistema debe manejar correctamente los errores que puedan surgir durante el proceso de registro, como por ejemplo, problemas de conexión con el servidor de correo electrónico.
 | Mockups                 | ![image](https://github.com/user-attachments/assets/b6f4a782-de08-4040-b806-c2eb45d52519)
-| Autor                   | Juliana Rodriguez
+| Autor                   | Andrés Criollo
 
 
 ***
@@ -21,10 +21,10 @@
 
 | Criterio      | Comentario                                | Revisado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | 0k. |  |
-| Consistente   |  |  |
-| Negociable    |  |  |
-| Valiosa       |  |  |
-| Estimable     |  |  |
-| Pequeña       |  |  |
-| Comprobable   |  |  |
+| Completo      | ok. | Juliana Rodriguez  |
+| Consistente   | ok. | Juliana Rodriguez  |
+| Negociable    | ok. | Juliana Rodriguez  |
+| Valiosa       | ok. | Juliana Rodriguez  |
+| Estimable     | ok. | Juliana Rodriguez  |
+| Pequeña       | ok. | Juliana Rodriguez  |
+| Comprobable   | ok. | Juliana Rodriguez  |
