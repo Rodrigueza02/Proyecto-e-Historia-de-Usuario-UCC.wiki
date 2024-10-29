@@ -10,7 +10,7 @@
 |                         |4. El usuario debe poder previsualizar los archivos adjuntos para verificar que se hayan cargado correctamente.
 |                         |5. El usuario debe poder elegir el orden en que se muestran los elementos dentro de la actualización. 
 |                         |6. Se debe informar al usuario sobre los derechos de autor y las restricciones legales relacionadas con la publicación de contenido.
-| Mockups                 |![image](https://github.com/user-attachments/assets/09ad285f-e37e-4ef0-953b-86b9eabe16fc)
+| Mockups                 |![9 (1)](https://github.com/user-attachments/assets/47d6e014-407e-4140-aa25-69b2d75c1806)
 | Autor                   | Juliana Rodriguez
 
 
@@ -18,12 +18,12 @@
 
 ### REVISION 
 
-| Criterio      | Comentario                                | Revisado por    |
-|---------------|-------------------------------------------|------------------|
-| Completo      | 0k. |  |
-| Consistente   |  |  |
-| Negociable    |  |  |
-| Valiosa       |  |  |
-| Estimable     |  |  |
-| Pequeña       |  |  |
-| Comprobable   |  |  |
+| Criterio      | Comentario                                | Revisado por         |
+|---------------|-------------------------------------------|----------------------|
+| Completo      | 0k.   |  |                                | Manuela Bethancourt  |
+| Consistente   | 0k.   |  |                                | Manuela Bethancourt  |
+| Negociable    | 0k.   |  |                                | Manuela betancourth  |
+| Valiosa       | 0k.   |  |                                | Manuela Bethancourt  |
+| Estimable     | 0k.   |  |                                | Manuela betancourth  |
+| Pequeña       | 0k.   |  |                                | Manuela betancourth  |
+| Comprobable   | 0k.   |  |                                | Manuela Bethancourt  |
