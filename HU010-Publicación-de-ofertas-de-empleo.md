@@ -5,7 +5,7 @@
 | Nombre                  | Publicación de ofertas de empleo                |
 | Descripción             | Como empresa quiero poder publicar ofertas de empleo con un título, descripción detallada y requisitos para atraer candidatos calificados.
 | Criterios de aceptación |1. Un formulario intuitivo que permita a las empresas ingresar toda la información necesaria para la oferta de empleo.
-|                         |2. Definir claramente los campos obligatorios como título del puesto, descripción del puesto, requisitos, beneficios, ubicación y fecha límite de postulación.
+|                         |2. Definir claramente los campos obligatorios como título del puesto, descripción del puesto, requisitos.
 |                         |3. Antes de publicar, permitir a las empresas ver una vista previa de cómo se verá la oferta en la plataforma.
 | Mockups                 |![image](https://github.com/user-attachments/assets/3aef0b65-6f3f-4cab-9236-526a8dbb7791)
 | Autor                   | Juliana Rodriguez
