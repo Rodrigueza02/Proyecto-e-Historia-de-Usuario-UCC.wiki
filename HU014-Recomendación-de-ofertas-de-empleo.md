@@ -9,10 +9,8 @@
 |                         |3. El sistema debe ofrecer una variedad de opciones, evitando mostrar siempre las mismas ofertas.
 |                         |4. Las sugerencias deben actualizarse regularmente a medida que el usuario interactúa con la plataforma y completa su perfil.
 |                         |5. Permitir al usuario ajustar las preferencias de búsqueda para mejorar las sugerencias. 
-|                         |6. Permitir al usuario marcar las sugerencias como relevantes o irrelevantes para mejorar el sistema a largo plazo.
-|                         |7. Tomar en cuenta la ubicación geográfica del usuario para sugerir ofertas cercanas.
 | Mockups                 |![image](https://github.com/user-attachments/assets/850db540-f2fd-4fbb-8979-a7aa70828566)
-| Autor                   | Juliana Rodriguez
+| Autor                   | Andres Criollo
 
 
 ***
@@ -21,10 +19,10 @@
 
 | Criterio      | Comentario                                | Revisado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | 0k. |  |
-| Consistente   |  |  |
-| Negociable    |  |  |
-| Valiosa       |  |  |
-| Estimable     |  |  |
-| Pequeña       |  |  |
-| Comprobable   |  |  |
+| Completo      | 0k. | Daniel Perez |
+| Consistente   | 0k. | Daniel Perez | 
+| Negociable    | 0k. | Daniel Perez |
+| Valiosa       | 0k. | Daniel Perez |
+| Estimable     | 0k. | Daniel Perez |
+| Pequeña       | 0k. | Daniel Perez |
+| Comprobable   | 0k. | Daniel Perez |
