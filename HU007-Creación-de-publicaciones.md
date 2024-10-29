@@ -9,7 +9,9 @@
 |                         |3. Cada actualización debe mostrar la fecha y hora en que fue publicada.
 |                         |5. La actualización debe estar asociada al perfil del usuario que la creó.
 |                         |6. Las actualizaciones se mostraran en orden, con las más recientes en la parte superior.
-| Mockups                 |![image](https://github.com/user-attachments/assets/9c63fb29-e54e-4361-8636-2693d11b741c)
+| Mockups                 |![20](https://github.com/user-attachments/assets/66a3c4f1-28c5-4f6f-8cb5-6be4f7915d34)
+
+
 | Autor                   | Juliana Rodriguez
 
 
