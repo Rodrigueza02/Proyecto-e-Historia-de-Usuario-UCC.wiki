@@ -8,9 +8,8 @@
 |                         |2. Indicar el estado de cada postulación.
 |                         |3. Mostrar los detalles de la oferta de empleo a la que se postuló el usuario.
 |                         |4. Indicar la fecha en que se realizó cada postulación. 
-|                         |5. Permitir al usuario filtrar sus postulaciones por estado, fecha o empresa.
+|                         |5. Permitir al usuario filtrar sus postulaciones por estado o fecha.
 |                         |6. Enviar notificaciones al usuario cuando haya cambios en el estado de sus postulaciones.
-|                         |7. Mostrar un historial de todas las comunicaciones relacionadas con cada postulación.
 | Mockups                 |![image](https://github.com/user-attachments/assets/3e76f05a-9cbb-4a15-af9e-e0fd0ea5a818)
 | Autor                   | Juliana Rodriguez
 
@@ -21,10 +20,10 @@
 
 | Criterio      | Comentario                                | Revisado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | Ok. | Andrés Criollo  |
-| Consistente   | Ok. | Andrés Criollo  |
-| Negociable    | Ok. | Andrés Criollo  |
-| Valiosa       | Ok. | Andrés Criollo  |
-| Estimable     | Ok. | Andrés Criollo  |
-| Pequeña       | Ok. | Andrés Criollo  |
-| Comprobable   | Ok. | Andrés Criollo  |
+| Completo      | 0k. | Andrés Criollo  |
+| Consistente   | 0k. | Andrés Criollo  |
+| Negociable    | 0k. | Andrés Criollo  |
+| Valiosa       | 0k. | Andrés Criollo  |
+| Estimable     | 0k. | Andrés Criollo  |
+| Pequeña       | 0k. | Andrés Criollo  |
+| Comprobable   | 0k. | Andrés Criollo  |
