@@ -19,11 +19,11 @@
 ### REVISION 
 
 | Criterio      | Comentario                                | Revisado por         |
-|---------------|-------------------------------------------|----------------------|
-| Completo      | 0k.   |  |                                | Manuela Bethancourt  |
-| Consistente   | 0k.   |  |                                | Manuela Bethancourt  |
-| Negociable    | 0k.   |  |                                | Manuela betancourth  |
-| Valiosa       | 0k.   |  |                                | Manuela Bethancourt  |
-| Estimable     | 0k.   |  |                                | Manuela betancourth  |
-| Pequeña       | 0k.   |  |                                | Manuela betancourth  |
-| Comprobable   | 0k.   |  |                                | Manuela Bethancourt  |
+|---------------|-------------------------------------------|---------------------|
+| Completo      | 0k.   | Manuela Bethancourt  |                                
+| Consistente   | 0k.   | Manuela Bethancourt  |                                
+| Negociable    | 0k.   | Manuela Bethancourt  |                                
+| Valiosa       | 0k.   | Manuela Bethancourt  |                                
+| Estimable     | 0k.   | Manuela Bethancourt  |                                
+| Pequeña       | 0k.   | Manuela Bethancourt  |                              
+| Comprobable   | 0k.   | Manuela Bethancourt  |                             
