@@ -9,7 +9,7 @@
 |                         |3. Permitir a los usuarios poder filtrar su búsqueda por medio de: ubicación, nivel de experiencia, salario, fecha de publicación, habilidades requeridas, empresa y más.
 |                         |4. Personalizar los resultados de búsqueda en función del historial de búsqueda y las preferencias del usuario.
 | Mockups                 |![image](https://github.com/user-attachments/assets/751caa0b-b1ce-41f6-8948-30c86b27c0dc)
-| Autor                   | Juliana rodriguez
+| Autor                   | Manuela Betancourth
 
 
 ***
@@ -18,10 +18,10 @@
 
 | Criterio      | Comentario                                | Revisado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      |  |  |
-| Consistente   |  |  |
-| Negociable    |  |  |
-| Valiosa       |  |  |
-| Estimable     |  |  |
-| Pequeña       |  |  |
-| Comprobable   |  |  |
+| Completo      | 0k. | Daniel Perez |
+| Consistente   | 0k. | Daniel Perez |
+| Negociable    | 0k. | Daniel Perez |
+| Valiosa       | 0k. | Daniel Perez |
+| Estimable     | 0k. | Daniel Perez |
+| Pequeña       | 0k. | Daniel Perez |
+| Comprobable   | 0k. | Daniel Perez |
