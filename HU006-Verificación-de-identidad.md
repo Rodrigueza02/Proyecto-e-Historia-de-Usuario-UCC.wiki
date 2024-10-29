@@ -9,9 +9,7 @@
 |                         |3. Una vez solicitada la verificación, el sistema debe enviar un código de verificación al medio elegido por el usuario.
 |                         |4. El usuario debe introducir el código de verificación en un campo específico dentro de la plataforma.
 |                         |5. El sistema validará que el código introducido por el usuario sea correcto y coincida con el código enviado.
-|                         |6. El sistema debe actualizar el estado de la cuenta del usuario, indicando que su identidad ha sido verificada.
-|                         |7. Se debe permitir al usuario solicitar un nuevo código de verificación en caso de no haber recibido el primero.
-|                         |8. El proceso de verificación debe ser seguro y proteger los datos del usuario. Los códigos de verificación deben ser únicos y tener una duración limitada.
+|                         |6. El proceso de verificación debe ser seguro y proteger los datos del usuario. Los códigos de verificación deben ser únicos y tener una duración limitada.
 | Mockups                 |![image](https://github.com/user-attachments/assets/a254e8ab-cec7-4aa2-9706-f053e2a20972)
 | Autor                   | Andrés Criollo
 
